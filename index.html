@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabarito - 24 Questões Sem Arredondamento</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            line-height: 1.3;
+        }
+        
+        body {
+            background: white;
+            padding: 15px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        h1 {
+            font-size: 22px;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .instructions {
+            background: #fff8e1;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #f39c12;
+            font-size: 13px;
+        }
+        
+        .answer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        
+        .answer-block {
+            padding: 12px;
+            border: 1px solid #bdc3c7;
+            border-radius: 6px;
+            background: #f8f9fa;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #e74c3c;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+        
+        .question {
+            font-size: 12px;
+            margin-bottom: 5px;
+            color: #2c3e50;
+        }
+        
+        .answer {
+            font-size: 13px;
+            font-weight: bold;
+            color: #27ae60;
+            background: #d5f4e6;
+            padding: 6px 10px;
+            border-radius: 4px;
+            margin-top: 5px;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .print-btn {
+            display: block;
+            margin: 15px auto;
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        @media print {
+            .print-btn { display: none; }
+            body { padding: 10px; }
+            .answer-grid { gap: 8px; }
+        }
+        
+        @media (max-width: 768px) {
+            .answer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .warning {
+            color: #e74c3c;
+            font-weight: bold;
+            background: #ffeaa7;
+            padding: 8px;
+            border-radius: 4px;
+            margin-top: 10px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>GABARITO - 24 PRIMEIRAS QUESTÕES</h1>
+        <p class="subtitle">RESULTADOS EXATOS - SEM ARREDONDAMENTO</p>
+    </div>
+
+    <div class="instructions">
+        <strong>⚠️ ATENÇÃO:</strong> Estes são os resultados exatos das multiplicações, 
+        <strong>sem qualquer arredondamento</strong>. Para atender ao requisito de 3 casas decimais, 
+        será necessário analisar a quarta casa decimal e arredondar conforme necessário.
+    </div>
+
+    <button class="print-btn" onclick="window.print()">IMPRIMIR GABARITO</button>
+
+    <div class="answer-grid">
+        <div class="answer-block">
+            <div class="question-number">Questão 1</div>
+            <div class="question">2,345 × 1,234</div>
+            <div class="answer">2,893730</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 2</div>
+            <div class="question">3,456 × 2,345</div>
+            <div class="answer">8,104320</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 3</div>
+            <div class="question">4,567 × 3,456</div>
+            <div class="answer">15,788352</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 4</div>
+            <div class="question">5,678 × 4,567</div>
+            <div class="answer">25,927826</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 5</div>
+            <div class="question">6,789 × 5,678</div>
+            <div class="answer">38,546342</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 6</div>
+            <div class="question">7,891 × 6,789</div>
+            <div class="answer">53,578599</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 7</div>
+            <div class="question">8,912 × 7,891</div>
+            <div class="answer">70,309592</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 8</div>
+            <div class="question">9,123 × 8,912</div>
+            <div class="answer">81,304176</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 9</div>
+            <div class="question">1,234 × 9,123</div>
+            <div class="answer">11,257782</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 10</div>
+            <div class="question">2,345 × 0,123</div>
+            <div class="answer">0,288435</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 11</div>
+            <div class="question">3,456 × 1,234</div>
+            <div class="answer">4,264704</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 12</div>
+            <div class="question">4,567 × 2,345</div>
+            <div class="answer">10,709615</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 13</div>
+            <div class="question">5,678 × 3,456</div>
+            <div class="answer">19,623168</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 14</div>
+            <div class="question">6,789 × 4,567</div>
+            <div class="answer">30,999363</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 15</div>
+            <div class="question">7,891 × 5,678</div>
+            <div class="answer">44,805298</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 16</div>
+            <div class="question">8,912 × 6,789</div>
+            <div class="answer">60,506568</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 17</div>
+            <div class="question">9,123 × 7,891</div>
+            <div class="answer">71,970393</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 18</div>
+            <div class="question">1,234 × 8,912</div>
+            <div class="answer">10,997408</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 19</div>
+            <div class="question">2,345 × 9,123</div>
+            <div class="answer">21,393435</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 20</div>
+            <div class="question">3,456 × 0,234</div>
+            <div class="answer">0,808704</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 21</div>
+            <div class="question">4,567 × 1,345</div>
+            <div class="answer">6,142615</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 22</div>
+            <div class="question">5,678 × 2,456</div>
+            <div class="answer">13,945168</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 23</div>
+            <div class="question">6,789 × 3,567</div>
+            <div class="answer">24,210363</div>
+        </div>
+        
+        <div class="answer-block">
+            <div class="question-number">Questão 24</div>
+            <div class="question">7,891 × 4,678</div>
+            <div class="answer">36,918298</div>
+        </div>
+    </div>
+
+    <div class="instructions">
+        <strong>📝 COMO USAR ESTE GABARITO:</strong><br>
+        1. Estes são os resultados exatos com todas as casas decimais<br>
+        2. Para obter 3 casas decimais, observe a 4ª casa decimal<br>
+        3. Se a 4ª casa for 5 ou mais, arredonde para cima<br>
+        4. Se a 4ª casa for 4 ou menos, mantenha as 3 casas
+    </div>
+
+    <div class="warning">
+        🎯 EXEMPLO: Questão 1 = 2,893730 → 4ª casa é 7 → Arredonda para 2,894
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const style = document.createElement('style');
+            style.textContent = `
+                @media print {
+                    @page {
+                        margin: 0.8cm;
+                        size: A4;
+                    }
+                    body { 
+                        padding: 5px !important;
+                        font-size: 11px;
+                    }
+                    .answer-grid { 
+                        gap: 6px !important;
+                    }
+                    .answer-block { 
+                        padding: 8px !important;
+                    }
+                    .answer {
+                        font-size: 12px !important;
+                    }
+                    .instructions, .warning {
+                        page-break-inside: avoid;
+                    }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>
